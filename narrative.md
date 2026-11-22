@@ -28,13 +28,13 @@ We have not succeeded.  However, we HAVE secured... well, maybe a favor.  Blackm
 
 We secure a base of operations on the [String of Pearls](./universe.md#the-string-of-pearls).  During a newscast about [the murder](./universe.md#session-2-the-string-of-pearls-heist-on-orionelle) the [Crownguards](./universe.md#) call to dress Last down, calling into question whether they can keep the heat off us.  We are assigned to establish contact and win over a [Sphenic](./universe.md#sphenic-polytechnic) scientist who is considering secretly turning coat.
 
-[Arlix Pearford](./universe.md#arlix-pearford) is a young up-and-coming university student in robotics on the unaffiliated moon of [Narovi](./universe.md#narovi). Caprice and Colton manufacture a defence conference/gun show on Narovi, hiring gyrovagues from Etym and showing off Last as a centrepiece.  A couple dozen attendees show up and are very interested in Last/gonne.
+[Arlix Pearford](./universe.md#arlix-pearford) is a young up-and-coming university student in robotics on the unaffiliated moon of [REDACTED]. Caprice and Colton manufacture a defence conference/gun show on Narovi, hiring gyrovagues from Etym and showing off Last as a centrepiece.  A couple dozen attendees show up and are very interested in Last/gonne.
 
 Arlix looks nervous; he has secret funding and is only here because his advisor made him attend. Coyote lures him to a secondary location, with a rookie tail who is in turn tailed by (rookie) Caprice.
 
 As they head to a pub, Last is approached by a reporter of the Participant Pearl for an interview and deftly deflects.  Arlix is getting secret funding from the Kiliad Consortium. Meanwhile Caprice pulls a knife on the tail and attempts to draw some information out of him.  Stalemate: nothing happens.
 
-Coyote starts to pull him into the Drift, and the tail - who turns out to be a spotter - calls in a sniper shot on Arlix.  As Caprice holds the spotter at knifepoint, Colton quickly locates them on the Orphan Vessel's Drift monitors and catches the two as they fall in.  As he bleeds out, Coyote and Colton work together to turn him into a ghost and bind him to the ship.  Although it's succeeding, the vines of the First Root are pulling toward his spirit... but the Signal Seed's leaves protect him.  And so... he is bound to the ship.
+Coyote starts to pull him into the Drift, and the tail - who turns out to be a spotter - calls in a sniper shot on Arlix.  As Caprice holds the spotter at knifepoint, Colton quickly locates them on the Orphan Vessel's Drift monitors and catches the two as they fall in.  As he bleeds out, [REDACTED]
 
 Last's gonne pulls them to do better than the sniper.  They veil threats to turn away a reporter, to no avail, attracting even more Participant curiosity.  The sniper evades them as Caprice interrogates the rookie, but they try and goad him out by getting into the open.  Colton picks up Caprice and as we hover, we see them being deliberately unsubtle.
 
@@ -43,17 +43,17 @@ The sniper takes the bait, but is no match for the Last Thing You Never Hear's f
 ## Session 4: NAROVI II
 2026/08/29
 
-Last stands over the corpse of the Freemoon sniper.  He seems to have been tracking Arlix for a while, with gear assembled from many different sources to mask the truth.  They pick up the gun - ramshackle but with a few high-end parts that might be traceable with some effort.  Not a gonne.
+Last stands over the corpse of the Freemoon sniper.  He seems to have been tracking [REDACTED] for a while, with gear assembled from many different sources to mask the truth.  They pick up the gun - ramshackle but with a few high-end parts that might be traceable with some effort.  Not a gonne.
 
 The diamond acorn siphon has grown and threatens us once again.  We use the ephemeris Signal Jammer to protect us for the third time and its narrative function fades, but the acorn realizes to focus on the Queen of Peace herself.  We lose full power and are grounded.
 
-Colton is walking through manuals and checklists teaching Arlix to pilot his new body.  It's not going great, as he is dysphoric, but he has a scientist's mind.  It takes days but he begins to be able to move and turn things on.  Colton teaches him to use the sensors... but he is upset by the presence of his own murder weapon aboard and takes Last as his killer.  He goes silent.
+Colton is walking through manuals and checklists [REDACTED]
 
 Last tries to demonstrate to him that their gonne is in fact the Last Thing You'll Never Hear.  Unfortunately he now is convinced they are EVEN MORE dangerous and demands their removal, using his Sphenic knowledge of orphan vessels to confine Last.
 
-Through weeks of therapeutic work Coyote helps him reach a type of radical acceptance with his fate and releases Last.  He has studied the infusion of metal with consciousness and now he IS a conscious machine... he grows fascinated with his body.  Caprice gets us a *very* expensive bottle of liquor, fermented in the cellar of the First Orchard a thousand years ago, from her brother.
+[REDACTED].  Caprice gets us a *very* expensive bottle of liquor, fermented in the cellar of the First Orchard a thousand years ago, from her brother.
 
-The narrasoulic power of the cider ripples over the face of the orphan vessel and it changes form, elongating and becoming more undulating and flowing in form.  The acorn adapts, but the ship's name is now... Isabella. It is neutralized, for now.  We report to Lord Crownguard.
+The narrasoulic power of the cider ripples over the face of the orphan vessel and it changes form, elongating and becoming more undulating and flowing in form.  The acorn adapts, [REDACTED]. It is neutralized, for now.  We report to Lord Crownguard.
 
 We submit the gun for engineering analysis on [Baudekin](./universe.md#Baudekin) and after study we are approached secretively by a Leo researcher.  We are able to leverage Caprice's royalty to get him to spill:  The metals originated on [Donn](./universe.md#Donn), one of the String of Pearls of House Fyonn.  It is not clear if Fyonn itself is involved.  We decide to pay Tessa a visit.
 
