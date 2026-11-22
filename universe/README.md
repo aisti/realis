@@ -54,8 +54,13 @@ Guard forgotten knowledge jealously.
 the Black Pearl of Exile.  Fifth of the moons of the String of Pearls.  A moon for prison.
 
 ### Impulse:
+Be free as the storm.
 
 ### Sentences
++1 The prisoners of Donn always bow their heads when guards are looking.
+
+
+
 
 
 ## Narovi
@@ -94,7 +99,8 @@ Give tribute to someone unworthy.
 ## The Freemoons Assembly
 ### Sentences
 - Freemoons captains always find a new route.
-- Freemons citizens always distrust authority.
+- Freemoons citizens always distrust authority.
+- +1 I always win a fight when I wield my iconic arms.
 
 ## The Leo Suzerainty
 ### Sentences

@@ -7,6 +7,15 @@ they/he/she
 Played by K.
 
 ### Skullduggerist
+Uses money and status to get what they want.
+
+Impulse: respond to a NOBLE problem with DISHONORABLE means.
+
+### Sentences
+- +1 I always have the right tool for nonviolent jobs
+
+### Ephemera
+- +3 When acting in service of House Crownguard and in alignment with Suzerainty-approved virtues, Cesare Crownguard always attains Suzerain Telemachus Leo X's favor.
 
 ## Coyote Daybreak
 it/it/its
@@ -23,8 +32,7 @@ I will meet someone whose potential is in total alignment with their reality.
 
 ### Sentences
 - +1 I always escape pursuers who have authority.
-- +0 I always know how to enter or leave the Drift
-  - PRIMED ("when I don't have a plan"?)
+- +1 I always know how to enter or leave the Drift when I don't know where to look next.
 - +1 I always guide others to emotional extremes when trouble finds them.
 - +0 I always bear the Drift's strange ❧mark☙.
 - +1 That weapon exudes more feeling and will to hurt than its gonnist does...
@@ -49,3 +57,12 @@ Cadet, First Order, the Interstellar Mail League
 ❧ ~~Queen of Peace~~ ☙
 ❧ Isabella ☙
 
+### Sentences
+- +1 I always announce my IML Credentials with unmistakable flair.
+
+### Ephemera
+- +2 Isabella is always rejuvenated by fluid environments.
+- +1 Freemoons armaments always express their wielders' individuality
+
+EXPENDED 
+- +0 My leaves always provide protection.
