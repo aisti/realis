@@ -149,3 +149,13 @@ Deceased.
 
 ## Cesare Crownguard
 The star of the suzerainty with a beautiful baritone voice.  Caprice's perfect older brother.  He spoils them.
+
+## Isabella
+The Orphan Vessel assigned to the Xenagogue of FCES III-8.  Formerly known as the Queen of Peace.
+
+## Moire, Doubt Embodied
+A carnivorous plant-like being of the Drift that seems to consume memories and create doubt.
+### Sentences
+- +0 Drifting visitors always wither away.
+- +1 Drifting thresholds always draw in those who want to escape their surroundings.
+- +2 I always make mortals in pursuit doubt their memory when they are between moons.

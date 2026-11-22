@@ -74,3 +74,47 @@ We want to dip Isabella in Corcra's waters in order to help her feel more at pea
 Last's gonne draws us to information hidden in a monastery and Coyote and Last decide to break in to steal it.  We fail immediately and get sent to Donn (yay!).
 
 Caprice calls Cesare to get us leveraged out; he says 2 months is the best he could possibly do.  Instead Tessa's sovereignty is conceded and Colton & Last leave her in the String of Pearls and head off to Baudekin to plan a prison break instead.
+
+## Session 6: DONN
+2026/11/07
+
+The prison of Donn is a great hollowed-out rock archway.
+
+Cesare provides Caprice and Colton with a pretext to visit Donn: an IML delivery.  Caprice gains the +3 ephemeris "when acting in service of House Crownguard and in alignment with Suzerainty-approved virtues, Cesare Crownguard always attains Suzerain Telemachus Leo X's favor."
+
+Coyote enters Drift finding another monastery thief
+SLAB, Donn prisoner
+machine being from Circuitslate model prisoner here for life maybe weapons supplier
+it finds out Last is a gonnist and sets a meeting for us to make in secret.  We find a way to shake the guards...
+
+Colton inquires about rumors of a strange gonne artifact while unloading the shipment and locates it.  Caprice exchanges a calling card and a lot of money for the gonne.
+
+Coyote and Last go to the meeting in an abandoned cell, but there's nothing there.  Drift shows: perseverance, the creation of something hidden from the authorities.  We uncover a hidden passage on the ceiling, the one place Donn guards never search.  Within we find SLAB's crowded workshop.
+
+It was all a trap: a Freemoon cell arrests us and prepares to execute us.  Last places blame on the gonne itself and they step back and argue about the nature and intents of justice.
+Firebrand and Lodestar NPCs
+
+Colton searches the Drift resonances to find our emotional cluster within walls where nothing should be there, and captures the cell and the rest of the band.  Caprice reunites Last and Last, and the cell is so intimidated they stand down and drop their iconic pistols.  We head in to turn them in to the Suzerainty.
+
+## Session 6.5: LIMINALIST ONE-SHOT
+2026/11/21
+
+Once some years ago, while Coyote wanders the drift... Ekos appears, a teen.  They meet.  Ekos is curious, precocious, and unable to fully/permanently leave the Drift.  
+
+Something changes, something is off, someone else is here... Coyote searches but its attempts wither away.  Our memories begin to vanish and gap, and Coyote attempts to bail *but can't.*  Panic ensues (for Coyote.  The kid is fine).
+
+Ekos determines that this is Moire, the embodiment of doubt.  Coyote tries to step away within the Drift, bringing them with it; it regains some memories of the present, but Moire is able to follow.  Ekos is losing more and more of their memories and is still a child.  
+
+
+Moire has breached Coyote's protections against Driftgoer incursions upon the FCES III-8, and so has this weird broken child.  Coyote baits Moire into eating itself instead.  Ekos comes back to their senses.  
+
+### PVP ENSUES. :)
+
+Ekos reveals - pretty idly - that he is searching for Arlix, who is prophesied to kill many people through some line of questioning pertaining to the melding of life and mechanica.  Coyote discharges all the narrasoulic force of its dream to shut him out.
+
+
+
+
+
+
+
