@@ -112,9 +112,13 @@ Moire has breached Coyote's protections against Driftgoer incursions upon the FC
 
 Ekos reveals - pretty idly - that he is searching for Arlix, who is prophesied to kill many people through some line of questioning pertaining to the melding of life and mechanica.  Coyote discharges all the narrasoulic force of its dream to shut him out.
 
+## Session 7: RECAP
+2026/12/12
 
+Coyote comes out of the Drift with intensity and purpose amid immense narrasoulic turbulence, gathering the team and taking a moment to calm Isabella.  Caprice gives Colton the CrownGuardBlackCard to update Isabella's defenses.
 
+Last, Caprice, and Colton interrogate the prisoners to determine Tessa's lover, and Last executes one of them.  This inspires the older prisoner to use prisoner Slag's body to begin using cutting and hacking into Isabella, and Caprice uses a formerly-fashionable magnet accessory to neutralize/obtain the tools.  We kill all but Slag.
 
+We return to Baudekin.  Colton gets another liminalist to confirm what happened in the Drift, and Caprice explores the gossip that's reached Baudekin.  Caprice denies involvement in the prison break to Tessa, who is privately freaking out.
 
-
-
+We tell Crownguard General Counsel/Vizier Medrin what we know about Tessa, Donn, the cell, and what happened.  He tells us to minimize interactions with Fyonn, but concedes that investigating them would be helpful.  Then Colton brings us to Danily.
